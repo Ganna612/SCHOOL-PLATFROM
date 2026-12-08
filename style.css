@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    /* background-color: rgb(243, 190, 198); */
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-size: 18px;
+    align-items: center;
+    padding: 5px;
+    background-color: rgb(238, 234, 234);
+}
+.nav .word i{
+color:  rgb(219, 57, 84,0.70);
+}
+.nav .word span{
+font-size: 20px;
+}
+.nav  .button button{
+padding: 13px;
+background-color: rgb(219, 57, 84,0.70);
+border-radius: 20px;
+}
+.nav  .button button:hover{
+    box-shadow: 4px 4px pink;
+}
+.parent .text h1{
+    font-size: 50px;
+}
+.parent .text p{
+color:rgb(82, 79, 79);
+}
+.parent .text button {
+    padding: 13px;
+background-color: rgb(219, 57, 84,0.70);
+border-radius: 20px;
+}
+.parent .text button:hover{
+    box-shadow: 4px 4px pink;
+}
+.parent .icon button {
+    box-shadow: 3px 3px rgb(228, 114, 133);
+}
+.parent .text {
+    padding-left: 60px;
+}
+.parent .text .eee{
+    padding-left:10px;
+}
+.parent{
+display:flex;
+justify-content: space-around;
+    /* background-color: rgb(243, 190, 198); */
+
+}
+.parent2 .word1 h2{
+    font-size: 50px;
+}
+.parent2 .word1 {
+    text-align: center;
+}
+.parent2 .word1 p{
+    color:rgb(82, 79, 79);
+}
+.parent2 .word1 h2 span{
+    color:rgb(235, 63, 92);
+}
+.parent2 .cardes{
+   display:flex;
+justify-content: space-around;
+}
+.parent2 .cardes .card1{
+    width:19%;
+    /* background-color: aquamarine; */
+    /* text-align: center; */
+    border-bottom-right-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 5px  5px  5px  5px rgb(128, 127, 127) ;
+    padding-left: 10px;
+}
+.parent2 .cardes .card1 i{
+    background-color: rgb(243, 107, 130);
+    margin-left: -10px;
+    border-bottom-right-radius: 10px;
+    padding: 10px;
+    font-size: 18px;
+}
+.parent3{
+    background-color: pink;
+    display: flex;
+    justify-content: space-around;
+    padding:40px;
+}
+.frist:hover{
+    transform:rotate(30deg);
+    transition: all 1.5s 0s ease;
+}
+.parent3 .photo img {
+    border-radius: 10px 10px;
+}
+.parent .img img {
+    padding-left:340px;
+    padding-bottom: 50px;
+}
+.parent3 .word2 .ppp{
+font-size: 25px;
+}
+.parent3 .word2 p {
+    color:rgb(82, 79, 79);
+}
+.parent3 .click  .butto1{
+    padding: 7px;
+    background-color: rgb(219, 57, 84,0.70);
+    color: aliceblue;
+}
+.parent3 .click  .butto2{
+    padding: 7px;
+    background-color: rgba(241, 235, 236, 0.7);
+    color: rgb(219, 57, 84,0.70);
+    margin-left: 80px;
+}
+.parent4 .sentence p{
+    font-size: 20px;
+}
+.parent4 .sentence h1{
+    font-size: 40px;
+}
+.parent4 .sentence button{
+    padding: 7px;
+    background-color: rgba(241, 235, 236, 0.7);
+    color: rgb(219, 57, 84,0.70);
+}
+.parent4 .picture img {
+    border-radius: 10px 10px;
+    box-shadow: 6px 6px 6px 6px rgb(131, 130, 130);
+    margin-left: 90px;
+
+}
+.parent4{
+    display:flex;
+    justify-content: space-around;
+    padding:40px;
+
+}
+.parent4 .sentence{
+    padding-left: 90px;
+}
